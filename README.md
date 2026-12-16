@@ -11,17 +11,27 @@ Games and experiments in interactive worlds, software, and AI.
 
 **[KingMade.co](https://kingmade.co)** · [Games](https://kingmade.co/games/) · [Music / FX](https://kingmade.co/music-fx/) · [Projects](https://kingmade.co/projects/)
 
-## Highline
+<p align="center">
+  <img src="assets/hurricane-party-wordmark.png" alt="Hurricane Party: tall white capitals with a striped surfboard for the I and a dog peeking out of the C, over the word Party drawn as a glossy pink inflatable flamingo pool float" width="640">
+</p>
 
-A touch-first surfing game set in Satellite Beach, Florida.
+<h2 align="center">Hurricane Party</h2>
 
-[![Highline illustrated key art](https://raw.githubusercontent.com/kingmadellc/Highline/main/releases/0.33.2/Brand/highline.png)](https://kingmadellc.github.io/Highline/)
+<p align="center"><strong>Everyone else evacuated. You brought a board.</strong></p>
 
-**[Play Highline](https://kingmadellc.github.io/Highline/)** · [Repository](https://github.com/kingmadellc/Highline) · [Explore Highline](https://kingmade.co/games/)
+A storm is about to hit Palmetto Key, a sunburnt little Florida island with one motel wedding chapel, one water tower and a lot of opinions. By the time it's over, the streets are rivers, the parking lot is a lagoon, and the stairs of the Pink Flamingo Motor Lodge are the best ramp in the county.
 
-Browser prototype. The cover is illustrated key art; follow Play to try the game.
+- **Ride the flood.** Carve, pump, grind and launch across a whole town as the water rises around you.
+- **Save what you can.** Tow your neighbors' stuff to the high school gym before it floats away: a cash box, a record-setting surfboard, one very loud double-neck guitar.
+- **Beat Kip to it.** Recovery Partners has a gold airboat, a buy-back desk and his eye on everything you're trying to save.
+- **Play the eye.** When the eye passes over, the island goes still. Bank your haul or go back for one more. Then the wind flips, and every current on the island runs the other way.
+- **Make the broadcast.** Frankie Vale calls every wipeout live on AM 880. Biscuit, a French bulldog in a bow tie, ends up in every photo, usually dead center.
 
-## Around the studio
+<p align="center"><em>In development at King Made for Xbox and PC.</em></p>
+
+## Also from King Made
+
+**Highline:** a touch-first surfing prototype set in Satellite Beach, Florida. [Play in your browser](https://kingmadellc.github.io/Highline/)
 
 Explore [Music / FX](https://kingmade.co/music-fx/) and [Projects](https://kingmade.co/projects/), including Mind Quests, Giftflow, Rout, Quell, Prompt Lab, and AI Skills.
 
